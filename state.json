@@ -405,8 +405,9 @@
   "kredit_dochrochno_pereschet",
   "antimif_bank_luchshe",
   "stavka_nominal_realnaya",
-  "antimif_arenda_vybroshennye"
+  "antimif_arenda_vybroshennye",
+  "antimif_dohod_investicii"
  ],
- "last_post_id": "antimif_arenda_vybroshennye",
- "last_run": "2026-11-29T18:57:25Z"
+ "last_post_id": "antimif_dohod_investicii",
+ "last_run": "2026-11-29T23:43:30Z"
 }
