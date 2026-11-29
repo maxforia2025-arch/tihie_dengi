@@ -403,8 +403,9 @@
   "cel_summy_imya",
   "privychka_pered_pokupkoy",
   "kredit_dochrochno_pereschet",
-  "antimif_bank_luchshe"
+  "antimif_bank_luchshe",
+  "stavka_nominal_realnaya"
  ],
- "last_post_id": "antimif_bank_luchshe",
- "last_run": "2026-11-28T23:23:59Z"
+ "last_post_id": "stavka_nominal_realnaya",
+ "last_run": "2026-11-29T13:54:32Z"
 }
