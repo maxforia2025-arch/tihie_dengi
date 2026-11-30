@@ -406,8 +406,9 @@
   "antimif_bank_luchshe",
   "stavka_nominal_realnaya",
   "antimif_arenda_vybroshennye",
-  "antimif_dohod_investicii"
+  "antimif_dohod_investicii",
+  "privychka_pauza_krupnoe"
  ],
- "last_post_id": "antimif_dohod_investicii",
- "last_run": "2026-11-29T23:43:30Z"
+ "last_post_id": "privychka_pauza_krupnoe",
+ "last_run": "2026-11-30T16:27:36Z"
 }
