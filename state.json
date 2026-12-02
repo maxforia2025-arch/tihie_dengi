@@ -410,8 +410,9 @@
   "privychka_pauza_krupnoe",
   "minimalka_karta_dolg",
   "antimif_vklad_slozhno",
-  "mehanika_dosrochnoe_pogashenie"
+  "mehanika_dosrochnoe_pogashenie",
+  "raschet_stoimost_vladenia"
  ],
- "last_post_id": "mehanika_dosrochnoe_pogashenie",
- "last_run": "2026-12-01T23:22:06Z"
+ "last_post_id": "raschet_stoimost_vladenia",
+ "last_run": "2026-12-02T08:21:43Z"
 }
