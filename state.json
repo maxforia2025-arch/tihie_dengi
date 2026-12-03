@@ -413,8 +413,9 @@
   "mehanika_dosrochnoe_pogashenie",
   "raschet_stoimost_vladenia",
   "privychka_sverka",
-  "vklad_prolongaciya"
+  "vklad_prolongaciya",
+  "mehanika_lestnica_vkladov"
  ],
- "last_post_id": "vklad_prolongaciya",
- "last_run": "2026-12-03T04:30:08Z"
+ "last_post_id": "mehanika_lestnica_vkladov",
+ "last_run": "2026-12-03T13:01:07Z"
 }
