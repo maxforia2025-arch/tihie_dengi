@@ -414,8 +414,9 @@
   "raschet_stoimost_vladenia",
   "privychka_sverka",
   "vklad_prolongaciya",
-  "mehanika_lestnica_vkladov"
+  "mehanika_lestnica_vkladov",
+  "raschet_zapas_kritich"
  ],
- "last_post_id": "mehanika_lestnica_vkladov",
- "last_run": "2026-12-03T13:01:07Z"
+ "last_post_id": "raschet_zapas_kritich",
+ "last_run": "2026-12-03T19:20:00Z"
 }
