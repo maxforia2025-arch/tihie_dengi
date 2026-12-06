@@ -421,8 +421,9 @@
   "chto_takoe_defolt_inflyatsii",
   "nalog_vklad_neoblagaemyi",
   "privychka_svery_bankomat",
-  "sravni_stavki_raz_v_god"
+  "sravni_stavki_raz_v_god",
+  "rezerv_na_remont"
  ],
- "last_post_id": "sravni_stavki_raz_v_god",
- "last_run": "2026-12-05T23:51:06Z"
+ "last_post_id": "rezerv_na_remont",
+ "last_run": "2026-12-06T14:06:48Z"
 }
