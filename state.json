@@ -425,8 +425,9 @@
   "rezerv_na_remont",
   "mehanika_zarplata_nalog",
   "nalog_vychet_iis_2",
-  "okrugli_platezh_vverh"
+  "okrugli_platezh_vverh",
+  "mehanika_bkm_besplatno"
  ],
- "last_post_id": "okrugli_platezh_vverh",
- "last_run": "2026-12-07T16:33:46Z"
+ "last_post_id": "mehanika_bkm_besplatno",
+ "last_run": "2026-12-08T00:12:27Z"
 }
