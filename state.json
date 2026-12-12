@@ -436,8 +436,9 @@
   "skidka_do_prazdnika",
   "kredit_naznachenie_summy",
   "raschet_procent_ot_dohoda",
-  "antimif_bolshaya_zarplata"
+  "antimif_bolshaya_zarplata",
+  "mehanika_nalog_deti"
  ],
- "last_post_id": "antimif_bolshaya_zarplata",
- "last_run": "2026-12-11T21:38:20Z"
+ "last_post_id": "mehanika_nalog_deti",
+ "last_run": "2026-12-12T03:52:13Z"
 }
