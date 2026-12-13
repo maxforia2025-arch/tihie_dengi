@@ -440,8 +440,9 @@
   "mehanika_nalog_deti",
   "privychka_summa_pered_snom",
   "vklad_prodlenie_stavka",
-  "cel_data_summa"
+  "cel_data_summa",
+  "cel_bez_summy"
  ],
- "last_post_id": "cel_data_summa",
- "last_run": "2026-12-13T02:29:14Z"
+ "last_post_id": "cel_bez_summy",
+ "last_run": "2026-12-13T07:20:10Z"
 }
