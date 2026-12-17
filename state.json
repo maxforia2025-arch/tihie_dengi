@@ -455,8 +455,9 @@
   "privychka_sverka_podpisok",
   "nalog_deti_vozvrat",
   "platit_za_uvedomleniya",
-  "ostatok_v_konce_dnya"
+  "ostatok_v_konce_dnya",
+  "vtoroe_reshenie_utrom"
  ],
- "last_post_id": "ostatok_v_konce_dnya",
- "last_run": "2026-12-17T17:00:19Z"
+ "last_post_id": "vtoroe_reshenie_utrom",
+ "last_run": "2026-12-17T21:48:50Z"
 }
