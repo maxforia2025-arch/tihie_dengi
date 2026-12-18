@@ -456,8 +456,9 @@
   "nalog_deti_vozvrat",
   "platit_za_uvedomleniya",
   "ostatok_v_konce_dnya",
-  "vtoroe_reshenie_utrom"
+  "vtoroe_reshenie_utrom",
+  "mehanika_okruglenie"
  ],
- "last_post_id": "vtoroe_reshenie_utrom",
- "last_run": "2026-12-17T21:48:50Z"
+ "last_post_id": "mehanika_okruglenie",
+ "last_run": "2026-12-18T10:54:18Z"
 }
