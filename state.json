@@ -461,8 +461,9 @@
   "nds_vklad_dolgosrok",
   "raschet_realnaya_stavka",
   "raschet_perepoluchka",
-  "antimif_akcia_uspej"
+  "antimif_akcia_uspej",
+  "protsent_na_ostatok_ne_avtomat"
  ],
- "last_post_id": "antimif_akcia_uspej",
- "last_run": "2026-12-19T15:38:57Z"
+ "last_post_id": "protsent_na_ostatok_ne_avtomat",
+ "last_run": "2026-12-19T20:54:50Z"
 }
