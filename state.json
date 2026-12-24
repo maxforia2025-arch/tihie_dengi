@@ -476,8 +476,9 @@
   "antimif_slozhno_investirovat",
   "mehanika_schet_dlya_naloga",
   "privychka_pauza_pered_pokupkoy",
-  "antimif_kredit_normalno"
+  "antimif_kredit_normalno",
+  "vklad_procenty_v_konce_sroka"
  ],
- "last_post_id": "antimif_kredit_normalno",
- "last_run": "2026-12-24T17:29:28Z"
+ "last_post_id": "vklad_procenty_v_konce_sroka",
+ "last_run": "2026-12-24T22:31:01Z"
 }
