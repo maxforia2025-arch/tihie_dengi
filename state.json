@@ -480,8 +480,9 @@
   "vklad_procenty_v_konce_sroka",
   "privychka_sverit_podpiski",
   "mehanika_vklad_procent_na_ostatok",
-  "mehanika_zarplata_dva_scheta"
+  "mehanika_zarplata_dva_scheta",
+  "raspiska_pri_zaeme_drugu"
  ],
- "last_post_id": "mehanika_zarplata_dva_scheta",
- "last_run": "2026-12-25T22:30:13Z"
+ "last_post_id": "raspiska_pri_zaeme_drugu",
+ "last_run": "2026-12-26T11:23:38Z"
 }
