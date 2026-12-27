@@ -485,8 +485,9 @@
   "prosrochka_kartina",
   "raschet_ceny_podpisok_god",
   "nalog_s_prodazhi_ve_onlain",
-  "nakopitelnyi_vs_vklad_gibkost"
+  "nakopitelnyi_vs_vklad_gibkost",
+  "nalog_prodazha_mashiny"
  ],
- "last_post_id": "nakopitelnyi_vs_vklad_gibkost",
- "last_run": "2026-12-27T17:11:50Z"
+ "last_post_id": "nalog_prodazha_mashiny",
+ "last_run": "2026-12-27T21:54:31Z"
 }
