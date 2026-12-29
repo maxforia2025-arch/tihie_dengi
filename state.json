@@ -488,8 +488,9 @@
   "nakopitelnyi_vs_vklad_gibkost",
   "nalog_prodazha_mashiny",
   "antimif_dohod_passiv",
-  "antimif_bank_sovetnik"
+  "antimif_bank_sovetnik",
+  "privychka_spisok_pered"
  ],
- "last_post_id": "antimif_bank_sovetnik",
- "last_run": "2026-12-28T21:16:09Z"
+ "last_post_id": "privychka_spisok_pered",
+ "last_run": "2026-12-29T01:30:33Z"
 }
